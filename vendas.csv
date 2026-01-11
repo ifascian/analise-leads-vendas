@@ -1,0 +1,11 @@
+ID,Data,Origem,Tempo_Resposta_Min,Status,Valor_Venda
+1,2023-10-01,Instagram,15,Convertido,150.00
+2,2023-10-01,Google,5,Convertido,200.00
+3,2023-10-02,E-mail,120,Perdido,0.00
+4,2023-10-02,Instagram,45,Perdido,0.00
+5,2023-10-03,Google,10,Convertido,250.00
+6,2023-10-03,Instagram,5,Convertido,150.00
+7,2023-10-04,E-mail,300,Perdido,0.00
+8,2023-10-04,Google,8,Convertido,210.00
+9,2023-10-05,Facebook,60,Perdido,0.00
+10,2023-10-05,Google,12,Convertido,190.00
